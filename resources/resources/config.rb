@@ -1,7 +1,7 @@
 # Cookbook:: rbale
 # Resource:: config
 
-actions :add, :remove, :register, :deregister
+actions :add, :remove
 default_action :add
 
 attribute :config_dir, kind_of: String, default: '/etc/redborder-ale'
