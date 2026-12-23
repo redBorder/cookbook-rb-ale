@@ -1,6 +1,14 @@
 cookbook-rb-ale CHANGELOG
 ===============
 
+## 2.0.0
+
+  - Miguel Negrón
+    - [87220b2] Merge pull request #15 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [87220b2] Merge pull request #15 from redBorder/improvement/#27292_remove_consul
+    - [f848c42] Remove consul dependencies
+
 ## 1.0.0
 
   - Miguel Negrón
