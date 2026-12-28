@@ -1,6 +1,13 @@
 cookbook-rb-ale CHANGELOG
 ===============
 
+## 2.0.1
+
+  - Miguel Negrón
+    - [198c430] Merge pull request #16 from redBorder/feature/sbom
+  - manegron
+    - [198c430] Generate the SBOM and the vulnerability report of each release
+
 ## 2.0.0
 
   - Miguel Negrón
