@@ -1,6 +1,13 @@
 cookbook-rb-ale CHANGELOG
 ===============
 
+## 2.0.4
+
+  - Miguel Negrón
+    - [07bb168] Merge pull request #22 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [e6c11f1] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 2.0.3
 
   - Miguel Negrón
